@@ -1,0 +1,9 @@
+{
+    "project_name": "Smart Pollution Control Recommendation Engine",
+    "rf_accuracy": 0.9330422125181951,
+    "ann_accuracy": 0.9286754002911208,
+    "mae": 4.514876273653567,
+    "mse": 91.91152838427948,
+    "rmse": 9.587050035557313,
+    "r2_score": 0.9289366032752409
+}

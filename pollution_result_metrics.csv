@@ -1,0 +1,4 @@
+Model,Task,Accuracy,MAE,MSE,RMSE,R2_Score
+Random Forest Classifier,Classification,0.9330422125181951,,,,
+ANN Classifier,Classification,0.9286754002911208,,,,
+Random Forest Regressor,Regression,,4.514876273653567,91.91152838427948,9.587050035557313,0.9289366032752409

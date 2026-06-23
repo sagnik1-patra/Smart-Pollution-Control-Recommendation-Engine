@@ -1,0 +1,29 @@
+project:
+  name: Smart Pollution Control Recommendation Engine
+  author: Sagnik Patra
+  version: '1.0'
+paths:
+  base_dir: C:\Users\NXTWAVE\Downloads\Smart Pollution Control Recommendation Engine
+  csv_path: C:\Users\NXTWAVE\Downloads\Smart Pollution Control Recommendation Engine\3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69.csv
+dataset:
+  rows: 3434
+  columns: 23
+  target_classification: pollution_severity
+  target_regression: pollutant_avg
+models:
+  classifier: RandomForestClassifier
+  regressor: RandomForestRegressor
+  deep_learning: ANN
+outputs:
+  h5: pollution_ann_model.h5
+  pkl:
+  - pollution_rf_classifier.pkl
+  - pollution_rf_regressor.pkl
+  - pollution_scaler.pkl
+  - pollution_label_encoders.pkl
+  - pollution_severity_encoder.pkl
+  json:
+  - pollution_project_metadata.json
+  - pollution_classification_results.json
+  - pollution_regression_results.json
+  - pollution_deep_learning_results.json

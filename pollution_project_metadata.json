@@ -1,0 +1,32 @@
+{
+    "project_title": "Smart Pollution Control Recommendation Engine",
+    "dataset": "C:\\Users\\NXTWAVE\\Downloads\\Smart Pollution Control Recommendation Engine\\3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69.csv",
+    "target_classification": "pollution_severity",
+    "target_regression": "pollutant_avg",
+    "features_used": [
+        "country_encoded",
+        "state_encoded",
+        "city_encoded",
+        "station_encoded",
+        "pollutant_id_encoded",
+        "latitude",
+        "longitude",
+        "pollutant_min",
+        "pollutant_max",
+        "year",
+        "month",
+        "day",
+        "hour"
+    ],
+    "severity_classes": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+    ],
+    "models": [
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "Artificial Neural Network"
+    ]
+}

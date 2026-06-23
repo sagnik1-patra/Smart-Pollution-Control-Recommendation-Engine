@@ -1,0 +1,14 @@
+project:
+  name: Smart Pollution Control Recommendation Engine
+  author: Sagnik Patra
+  version: '1.0'
+severity_classes:
+- Low
+- Moderate
+- High
+- Critical
+models:
+  classification:
+  - Random Forest Classifier
+  - ANN
+  regression: Random Forest Regressor

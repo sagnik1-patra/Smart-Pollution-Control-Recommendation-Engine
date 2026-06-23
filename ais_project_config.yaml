@@ -1,0 +1,45 @@
+project:
+  name: Smart Pollution Control Recommendation Engine
+  author: Sagnik Patra
+  version: '1.0'
+  algorithm_prefix: AIS
+dataset:
+  path: C:\Users\NXTWAVE\Downloads\Smart Pollution Control Recommendation Engine\3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69.csv
+  rows: 3434
+  columns: 23
+severity_classes:
+- Low
+- Moderate
+- High
+- Critical
+models:
+  classification:
+  - Random Forest Classifier
+  - ANN Classifier
+  regression: Random Forest Regressor
+outputs:
+  prefix: ais_
+  h5: ais_ann_model.h5
+  pkl:
+  - ais_rf_classifier.pkl
+  - ais_rf_regressor.pkl
+  - ais_scaler.pkl
+  - ais_label_encoders.pkl
+  csv:
+  - ais_result_metrics.csv
+  - ais_classification_report.csv
+  - ais_prediction_results.csv
+  - ais_processed_with_recommendations.csv
+  - ais_model_comparison.csv
+  - ais_regression_metrics.csv
+  graphs:
+  - ais_accuracy_graph.png
+  - ais_confusion_matrix_heatmap.png
+  - ais_ann_confusion_matrix_heatmap.png
+  - ais_comparison_graph.png
+  - ais_prediction_graph.png
+  - ais_result_graph.png
+  - ais_ann_training_accuracy_graph.png
+  - ais_ann_training_loss_graph.png
+  json: ais_final_results_summary.json
+  yaml: ais_project_config.yaml

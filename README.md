@@ -1,7 +1,3 @@
-# Smart Pollution Control Recommendation Engine using AIS
-
-![ANN Training Accuracy](ais_ann_training_accuracy_graph.png)
-
 ## 📌 Project Overview
 
 The **Smart Pollution Control Recommendation Engine using AIS (Artificial Immune System)** is an intelligent machine learning system designed to analyze air pollution data, classify pollution severity, predict pollution levels, and generate actionable pollution control recommendations.
@@ -28,6 +24,11 @@ The primary objectives of this project are:
 - Analyze pollution patterns across locations.
 - Generate visual analytics for decision making.
 - Store trained models for future deployment.
+
+---
+# Smart Pollution Control Recommendation Engine using AIS
+
+![ANN Training Accuracy](ais_ann_training_accuracy_graph.png)
 
 ---
 
